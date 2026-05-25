@@ -1,0 +1,46 @@
+// g++ -c data.cpp -o data.o
+// g++ -c main.cpp -o main.o
+// g++ compute_mean.cpp load_data.cpp -o compute_mean
+g++ -std=c++20 file.cpp -o output
+
+
+or build
+
+ctrl + c will terminate a code from running
+
+change from : 
+while (dx != 0.0);
+
+change to : n++;
+while (dx != 0.0 && n < 10);
+// so this will stop the code from running forever and ever 
+
+previously : 
+do
+{
+  dx = -eval_function(x) / eval_derivative(x);
+  x += dx;
+  std::cerr << "x = " << x << ", dx = " << dx << "\n";
+  n++;
+}
+while (dx != 0.0 && n < 10);
+
+afterwards(w error message) : 
+do
+{
+  float dfx = eval_derivative(x);
+  if (dfx == 0.0)
+    throw std::runtime_error("derivative at x = " + std::to_string(x) + " is zero. "
+     "Maybe try a different initial guess?");
+  dx = -eval_function(x) / dfx;
+  x += dx;
+}
+while (dx != 0.0);
+
+#define VAR(x) std::cerr << __FILE__ << ", in " << __func__ << "(), line " << __LINE__ << ": " << #x << " = " << x << "\n"
+
+x += dx;
+VAR(x);
+VAR(dx);
+}
+while (dx != 0.0);

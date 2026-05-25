@@ -1,0 +1,1 @@
+in the function the nelem is not defined but in .h it is. 

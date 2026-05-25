@@ -1,0 +1,14 @@
+so the stats.cpp file added how to find the power and the standard deviation function codes
+the stats.h file included the files and we've declared to #include <cmaths> 
+
+now the compute_mean.cpp file includes 
+    for (const auto& pat : data)
+      std::cout << compute_mean (pat) << " ± " << compute_stddev (pat) << "\n";
+
+which means the standard deviation is also shown in the output of this code 
+
+
+MOVED POWER FUNCTION into the stats.h file
+make sure no semi-colon and to add the inline code for it to work 
+
+inline keyword allows us to fully define a function within a header file.

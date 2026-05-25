@@ -1,0 +1,1 @@
+the variable was a double instead of a float in the stats.cpp file 

@@ -1,0 +1,1 @@
+make sure the function is in the cpp file and in the h file. also make sure to include a semi colon

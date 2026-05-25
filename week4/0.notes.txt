@@ -1,0 +1,11 @@
+std::getline(std::cin, s.name); gets both name 
+
+instead of 
+std::cin >> s.firstname; 
+std::cin >> s.lastname; 
+
+using 
+ctype
+dtype
+
+makes a new header and then replaces all function code names

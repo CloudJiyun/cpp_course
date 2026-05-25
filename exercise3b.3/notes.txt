@@ -1,0 +1,1 @@
+making sure that the .h variable is the same as the other one. 
